@@ -1,8 +1,9 @@
-package com.codamusic.core
+package com.codamusic.core.data
 
 import com.codamusic.core.database.CoreDatabase
 import com.codamusic.core.database.entities.asDomainModel
 import com.codamusic.core.database.entities.asEntityModel
+import com.codamusic.core.domain.TagRepository
 import com.codamusic.core.domain.models.LibraryTag
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map

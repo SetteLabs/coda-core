@@ -1,4 +1,4 @@
-package com.codamusic.core
+package com.codamusic.core.domain
 
 import com.codamusic.core.domain.models.LibraryTag
 import kotlinx.coroutines.flow.Flow

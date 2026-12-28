@@ -1,4 +1,4 @@
-package com.codamusic.core
+package com.codamusic.core.database
 
 import com.codamusic.core.domain.models.LibraryTag
 
