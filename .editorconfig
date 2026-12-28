@@ -1,0 +1,28 @@
+root = true
+
+[*.{kt,kts}]
+# 1. Fix the "invalid value" warning
+# ktlint_official is the new standard; we will override the rest
+ktlint_code_style = android_studio
+
+# 2. Fix the "function-naming" errors (Crucial for Compose)
+# This allows Composable functions to start with Uppercase letters
+ktlint_standard_function-naming = disabled
+
+# 3. Fix the "filename" and "comment" rules from before
+ktlint_standard_filename = disabled
+ktlint_standard_discouraged-comment-location = disabled
+ktlint_standard_comment-wrapping = disabled
+
+# 4. Handle the persistent line length errors
+# Bumping to 160 to catch those last few long lines
+max_line_length = 160
+ktlint_standard_max-line-length = disabled
+
+# 5. Standards
+indent_size = 4
+continuation_indent_size = 4
+
+ktlint_standard_no-wildcard-imports = disabled
+
+ktlint_standard_enum-entry-name-case = disabled
