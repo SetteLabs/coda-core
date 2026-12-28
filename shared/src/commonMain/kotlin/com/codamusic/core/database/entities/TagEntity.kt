@@ -15,7 +15,7 @@ data class TagEntity(
     val colorKey: Int = 0,
     val order: Int = 0,
     val isDeleted: Boolean = false,
-    val isCustom: Boolean = true,
+    val isCustom: Boolean = true
 )
 
 fun LibraryTag.asEntityModel(): TagEntity = TagEntity(
@@ -26,7 +26,7 @@ fun LibraryTag.asEntityModel(): TagEntity = TagEntity(
     colorKey = colorKey,
     order = order,
     isDeleted = isDeleted,
-    isCustom = isCustom,
+    isCustom = isCustom
 )
 
 fun TagEntity.asDomainModel(): LibraryTag = LibraryTag(
@@ -37,7 +37,7 @@ fun TagEntity.asDomainModel(): LibraryTag = LibraryTag(
     colorKey = colorKey,
     order = order,
     isDeleted = isDeleted,
-    isCustom = isCustom,
+    isCustom = isCustom
 )
 
 fun List<TagEntity>.asDomainModel(): List<LibraryTag> = this.map { it.asDomainModel() }

@@ -1,8 +1,8 @@
 package com.codamusic.core.database.models
 
-import kotlinx.serialization.Serializable
 import kotlin.uuid.ExperimentalUuidApi
 import kotlin.uuid.Uuid
+import kotlinx.serialization.Serializable
 
 @Serializable
 data class LibraryTag
@@ -16,5 +16,5 @@ constructor(
     val order: Int = 0,
     val isDeleted: Boolean = false,
     val isCustom: Boolean = true,
-    val isSelected: Boolean = false,
+    val isSelected: Boolean = false
 )

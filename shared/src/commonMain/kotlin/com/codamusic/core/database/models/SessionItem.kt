@@ -1,9 +1,9 @@
 package com.codamusic.core.database.models
 
-import kotlinx.serialization.Serializable
 import kotlin.time.Clock
 import kotlin.uuid.ExperimentalUuidApi
 import kotlin.uuid.Uuid
+import kotlinx.serialization.Serializable
 
 @OptIn(ExperimentalUuidApi::class)
 @Serializable
@@ -24,7 +24,7 @@ data class SessionItem(
     val sessionId: String = "",
     val libraryId: String = "",
     val tags: List<String> = emptyList(),
-    val isActive: Boolean = false,
+    val isActive: Boolean = false
 ) {
     companion object {
         fun fromLibraryItem(item: LibraryItem): SessionItem = SessionItem(
@@ -41,7 +41,7 @@ data class SessionItem(
             duration = 0L,
             libraryId = item.id,
             tags = item.tagIds,
-            updated = Clock.System.now().toString(),
+            updated = Clock.System.now().toString()
         )
     }
 }

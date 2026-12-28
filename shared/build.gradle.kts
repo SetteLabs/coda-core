@@ -47,7 +47,7 @@ kotlin {
             watchosSimulatorArm64(),
             // iOS sim with watch scheme
             iosX64(),
-            watchosX64(),
+            watchosX64()
         )
 
     appleTargets.forEach { target ->

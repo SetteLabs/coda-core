@@ -13,5 +13,5 @@ data class Folder(
     val colorKey: Int = 0,
     val order: Int = 0,
     val updatedAt: Long = Clock.System.now().toEpochMilliseconds(),
-    val isArchived: Boolean = false,
+    val isArchived: Boolean = false
 )

@@ -1,7 +1,7 @@
 package com.codamusic.core
 
-import platform.Foundation.NSProcessInfo
 import kotlin.experimental.ExperimentalNativeApi
+import platform.Foundation.NSProcessInfo
 
 /**
  * This implementation is shared by all Apple targets

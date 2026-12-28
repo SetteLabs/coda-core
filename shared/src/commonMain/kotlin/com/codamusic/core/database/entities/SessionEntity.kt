@@ -15,7 +15,7 @@ data class SessionEntity(
     val updated: String,
     val duration: Long,
     val sessionItems: List<SessionItem>,
-    val isDeleted: Boolean = false,
+    val isDeleted: Boolean = false
 )
 
 fun Session.asEntityModel(): SessionEntity = SessionEntity(
@@ -24,7 +24,7 @@ fun Session.asEntityModel(): SessionEntity = SessionEntity(
     updated = updated,
     duration = duration,
     sessionItems = sessionItems,
-    isDeleted = false,
+    isDeleted = false
 )
 
 fun List<Session>.asEntityModel(): List<SessionEntity> = map { it.asEntityModel() }
@@ -35,6 +35,6 @@ fun List<SessionEntity>.asDomainModel(): List<Session> = map { entity ->
         created = entity.created,
         updated = entity.updated,
         duration = entity.duration,
-        sessionItems = ArrayList(entity.sessionItems),
+        sessionItems = ArrayList(entity.sessionItems)
     )
 }

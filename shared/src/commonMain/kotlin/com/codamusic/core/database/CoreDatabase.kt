@@ -16,7 +16,7 @@ import kotlinx.coroutines.IO
 @Database(
     entities = [LibraryItemEntity::class, SessionEntity::class, TagEntity::class, FolderEntity::class],
     version = 2,
-    exportSchema = true,
+    exportSchema = true
 )
 @TypeConverters(Converters::class)
 @ConstructedBy(CoreDatabaseConstructor::class)

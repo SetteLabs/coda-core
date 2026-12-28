@@ -18,7 +18,7 @@ data class SessionItemEntity(
     val updated: String,
     val sessionId: String,
     val libraryId: String,
-    val tags: List<String>,
+    val tags: List<String>
 )
 
 fun SessionItem.toEntity(): SessionItemEntity = SessionItemEntity(
@@ -30,7 +30,7 @@ fun SessionItem.toEntity(): SessionItemEntity = SessionItemEntity(
     updated = updated,
     sessionId = sessionId,
     libraryId = libraryId,
-    tags = tags,
+    tags = tags
 )
 
 fun List<SessionItem>.toEntities(): List<SessionItemEntity> = this.map { it.toEntity() }

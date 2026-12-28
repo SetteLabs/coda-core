@@ -31,7 +31,7 @@ data class LibraryItem(
     val isArchived: Boolean = false,
     val isDeleted: Boolean = false,
     val pinned: Boolean = false,
-    val isActive: Boolean = false,
+    val isActive: Boolean = false
 )
 
 fun LibraryItem.toTagPairs(): List<Pair<String, Int>> = tagList.map { tag -> tag.name to tag.colorKey }

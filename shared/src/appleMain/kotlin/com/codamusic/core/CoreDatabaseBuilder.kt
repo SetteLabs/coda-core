@@ -20,7 +20,7 @@ private fun getDatabaseBuilder(): RoomDatabase.Builder<CoreDatabase> {
         inDomain = NSUserDomainMask,
         appropriateForURL = null,
         create = true,
-        error = null,
+        error = null
     ) ?: error("Failed to locate NSDocumentDirectory for SQLite database")
 
     val dbFilePath = "${documentDirectory.path}/hydrogen_core.db"

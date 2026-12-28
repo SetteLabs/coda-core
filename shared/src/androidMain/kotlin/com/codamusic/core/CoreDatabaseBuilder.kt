@@ -9,6 +9,6 @@ fun getDatabaseBuilder(context: Context): RoomDatabase.Builder<CoreDatabase> {
     val dbFile = context.getDatabasePath("coda.db")
     return Room.databaseBuilder<CoreDatabase>(
         context = context.applicationContext,
-        name = dbFile.absolutePath,
+        name = dbFile.absolutePath
     )
 }

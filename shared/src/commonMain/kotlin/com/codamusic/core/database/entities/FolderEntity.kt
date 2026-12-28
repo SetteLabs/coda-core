@@ -13,10 +13,10 @@ import com.codamusic.core.database.models.Folder
             entity = FolderEntity::class,
             parentColumns = ["id"],
             childColumns = ["parentId"],
-            onDelete = ForeignKey.CASCADE,
-        ),
+            onDelete = ForeignKey.CASCADE
+        )
     ],
-    indices = [Index(value = ["parentId"])],
+    indices = [Index(value = ["parentId"])]
 )
 data class FolderEntity(
     @PrimaryKey val id: String,
@@ -26,7 +26,7 @@ data class FolderEntity(
     val pinned: Boolean,
     val order: Int,
     val updatedAt: Long,
-    val isArchived: Boolean = false,
+    val isArchived: Boolean = false
 )
 
 fun FolderEntity.toDomain(): Folder = Folder(
@@ -37,7 +37,7 @@ fun FolderEntity.toDomain(): Folder = Folder(
     pinned = pinned,
     order = order,
     updatedAt = updatedAt,
-    isArchived = isArchived,
+    isArchived = isArchived
 )
 
 fun Folder.toEntity(): FolderEntity = FolderEntity(
@@ -48,7 +48,7 @@ fun Folder.toEntity(): FolderEntity = FolderEntity(
     pinned = pinned,
     order = order,
     updatedAt = updatedAt,
-    isArchived = isArchived,
+    isArchived = isArchived
 )
 
 fun List<FolderEntity>.asDomainModel(): List<Folder> = this.map { it.toDomain() }

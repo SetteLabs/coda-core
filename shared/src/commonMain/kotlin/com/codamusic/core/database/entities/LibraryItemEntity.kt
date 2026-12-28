@@ -18,10 +18,10 @@ import com.codamusic.core.database.models.MeterConfig
             entity = FolderEntity::class,
             parentColumns = ["id"],
             childColumns = ["folderId"],
-            onDelete = ForeignKey.SET_NULL,
-        ),
+            onDelete = ForeignKey.SET_NULL
+        )
     ],
-    indices = [Index(value = ["folderId"])],
+    indices = [Index(value = ["folderId"])]
 )
 data class LibraryItemEntity(
     @PrimaryKey
@@ -47,7 +47,7 @@ data class LibraryItemEntity(
     val durations: List<Int> = emptyList(),
     val tags: List<String> = emptyList(),
     val pinned: Boolean = false,
-    val isArchived: Boolean = false,
+    val isArchived: Boolean = false
 )
 
 fun LibraryItem.asEntityModel(): LibraryItemEntity = LibraryItemEntity(
@@ -73,7 +73,7 @@ fun LibraryItem.asEntityModel(): LibraryItemEntity = LibraryItemEntity(
     durations = durations.toList(),
     tags = tagIds,
     isArchived = isArchived,
-    pinned = pinned,
+    pinned = pinned
 )
 
 fun LibraryItemEntity.asDomainModel(): LibraryItem = LibraryItem(
@@ -101,7 +101,7 @@ fun LibraryItemEntity.asDomainModel(): LibraryItem = LibraryItem(
     tagIds = tags,
     isArchived = isArchived,
     pinned = pinned,
-    isActive = false,
+    isActive = false
 )
 
 fun List<LibraryItemEntity>.asDomainModel(): List<LibraryItem> = this.map { it.asDomainModel() }
