@@ -29,6 +29,14 @@ fun Session.asEntityModel(): SessionEntity = SessionEntity(
 
 fun List<Session>.asEntityModel(): List<SessionEntity> = map { it.asEntityModel() }
 
+fun SessionEntity.asDomainModel(): Session = Session(
+    id = id,
+    created = created,
+    updated = updated,
+    duration = duration,
+    sessionItems = sessionItems
+)
+
 fun List<SessionEntity>.asDomainModel(): List<Session> = map { entity ->
     Session(
         id = entity.id,
