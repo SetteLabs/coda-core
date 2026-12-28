@@ -1,4 +1,4 @@
-package com.codamusic.core.database.models
+package com.codamusic.core.domain.models
 
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable

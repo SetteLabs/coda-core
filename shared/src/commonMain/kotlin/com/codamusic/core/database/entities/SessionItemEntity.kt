@@ -4,7 +4,7 @@ import androidx.room.Entity
 import androidx.room.PrimaryKey
 import androidx.room.TypeConverters
 import com.codamusic.core.database.Converters
-import com.codamusic.core.database.models.SessionItem
+import com.codamusic.core.domain.models.SessionItem
 
 @TypeConverters(Converters::class)
 @Entity

@@ -1,9 +1,9 @@
 package com.codamusic.core.database
 
 import androidx.room.TypeConverter
-import com.codamusic.core.database.models.BeatEmphasis
-import com.codamusic.core.database.models.MeterConfig
-import com.codamusic.core.database.models.SessionItem
+import com.codamusic.core.domain.models.BeatEmphasis
+import com.codamusic.core.domain.models.MeterConfig
+import com.codamusic.core.domain.models.SessionItem
 import kotlinx.serialization.json.Json
 
 class Converters {

@@ -1,4 +1,4 @@
-package com.codamusic.core.database.models
+package com.codamusic.core.domain.models
 
 import kotlin.uuid.ExperimentalUuidApi
 import kotlin.uuid.Uuid

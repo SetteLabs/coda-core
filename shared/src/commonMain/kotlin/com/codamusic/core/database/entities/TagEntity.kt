@@ -2,7 +2,7 @@ package com.codamusic.core.database.entities
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey
-import com.codamusic.core.database.models.LibraryTag
+import com.codamusic.core.domain.models.LibraryTag
 import kotlin.Boolean
 
 @Entity(tableName = "tags")

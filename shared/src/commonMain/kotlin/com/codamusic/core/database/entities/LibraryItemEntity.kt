@@ -6,9 +6,9 @@ import androidx.room.Index
 import androidx.room.PrimaryKey
 import androidx.room.TypeConverters
 import com.codamusic.core.database.Converters
-import com.codamusic.core.database.models.BeatEmphasis
-import com.codamusic.core.database.models.LibraryItem
-import com.codamusic.core.database.models.MeterConfig
+import com.codamusic.core.domain.models.BeatEmphasis
+import com.codamusic.core.domain.models.LibraryItem
+import com.codamusic.core.domain.models.MeterConfig
 
 @TypeConverters(Converters::class)
 @Entity(
