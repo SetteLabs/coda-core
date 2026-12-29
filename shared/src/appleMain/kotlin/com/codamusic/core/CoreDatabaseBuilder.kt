@@ -3,10 +3,10 @@ package com.codamusic.core
 import androidx.room.Room
 import androidx.room.RoomDatabase
 import com.codamusic.core.database.CoreDatabase
-import com.codamusic.core.database.FolderDao
-import com.codamusic.core.database.LibraryDao
-import com.codamusic.core.database.TagDao
 import com.codamusic.core.database.buildCoreDatabase
+import com.codamusic.core.database.dao.FolderDao
+import com.codamusic.core.database.dao.LibraryDao
+import com.codamusic.core.database.dao.TagDao
 import kotlinx.cinterop.ExperimentalForeignApi
 import kotlinx.cinterop.UnsafeNumber
 import platform.Foundation.NSDocumentDirectory

@@ -4,8 +4,8 @@ import androidx.room.Entity
 import androidx.room.PrimaryKey
 import androidx.room.TypeConverters
 import com.codamusic.core.database.Converters
-import com.codamusic.core.database.models.Session
-import com.codamusic.core.database.models.SessionItem
+import com.codamusic.core.domain.models.Session
+import com.codamusic.core.domain.models.SessionItem
 
 @TypeConverters(Converters::class)
 @Entity(tableName = "sessions")
@@ -28,6 +28,14 @@ fun Session.asEntityModel(): SessionEntity = SessionEntity(
 )
 
 fun List<Session>.asEntityModel(): List<SessionEntity> = map { it.asEntityModel() }
+
+fun SessionEntity.asDomainModel(): Session = Session(
+    id = id,
+    created = created,
+    updated = updated,
+    duration = duration,
+    sessionItems = sessionItems
+)
 
 fun List<SessionEntity>.asDomainModel(): List<Session> = map { entity ->
     Session(

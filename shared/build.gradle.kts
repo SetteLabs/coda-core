@@ -9,7 +9,7 @@ plugins {
 }
 
 group = "com.codamusic.core"
-version = "0.0.1"
+version = "0.0.2"
 
 kmmbridge {
     frameworkName.set("CodaCore")

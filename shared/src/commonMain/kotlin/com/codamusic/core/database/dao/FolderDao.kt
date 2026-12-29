@@ -1,4 +1,4 @@
-package com.codamusic.core.database
+package com.codamusic.core.database.dao
 
 import androidx.room.Dao
 import androidx.room.Insert

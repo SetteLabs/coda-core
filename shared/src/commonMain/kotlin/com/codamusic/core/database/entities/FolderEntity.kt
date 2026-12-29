@@ -4,7 +4,7 @@ import androidx.room.Entity
 import androidx.room.ForeignKey
 import androidx.room.Index
 import androidx.room.PrimaryKey
-import com.codamusic.core.database.models.Folder
+import com.codamusic.core.domain.models.Folder
 
 @Entity(
     tableName = "folders",

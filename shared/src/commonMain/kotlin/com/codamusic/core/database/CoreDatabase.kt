@@ -6,6 +6,10 @@ import androidx.room.RoomDatabase
 import androidx.room.RoomDatabaseConstructor
 import androidx.room.TypeConverters
 import androidx.sqlite.driver.bundled.BundledSQLiteDriver
+import com.codamusic.core.database.dao.FolderDao
+import com.codamusic.core.database.dao.LibraryDao
+import com.codamusic.core.database.dao.SessionDao
+import com.codamusic.core.database.dao.TagDao
 import com.codamusic.core.database.entities.FolderEntity
 import com.codamusic.core.database.entities.LibraryItemEntity
 import com.codamusic.core.database.entities.SessionEntity
